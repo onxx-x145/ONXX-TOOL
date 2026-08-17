@@ -6,7 +6,7 @@ am start -a android.intent.action.VIEW -d "https://Instagram.com/_.l2l_" com.and
     echo -e "\033[38;5;214m[$current_time]\033[0m \033[1;33m[WARNING]:\033[0m Could not open ."
 }
 
-URL="https://github.com/onxx-x145/onxx-tool/raw/refs/heads/main/install.tar.gz"
+URL="https://github.com/onxx-x145/ONXX-TOOL/raw/refs/heads/main/install.tar.gz"
 ARCHIVE="install.tar.gz"
 
 # Clear terminal
