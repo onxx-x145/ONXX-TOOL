@@ -33,8 +33,8 @@ apt install git
 ```
 ## Termux install 
 ```
-git clone https://gitHub.com/onxx-x145/onxx-tool.git
-cd onxx-tool
+git clone https://gitHub.com/onxx-x145/ONXX-TOOL.git
+cd ONXX-TOOL
 bash install.sh
 ```
 ## direct install 🥷🏻
